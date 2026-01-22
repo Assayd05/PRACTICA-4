@@ -1,5 +1,5 @@
 # Importa la clase Flask desde la librería flask
-from flask impogit initrt Flask
+from flask import Flask
 
 # Crea una instancia de la aplicación Flask
 app = Flask(__name__)
