@@ -7,13 +7,13 @@ app = Flask(__name__)
 # Define una ruta (URL) para la página principal "/"
 @app.route('/')
 def hola_mundo():
-    # Lo que se devuelve aquí se mostrará en el navegador
-    return '¡Hola! Mi pipeline de DevOps funciona correctamente.'
+    # Mensaje específico para la rama 1
+    return 'Hola 👋 Esta es mi rama1 y sí me salió bien.'
 
-# Segunda ruta "/adios"
-@app.route('/adios')
-def adios():
-    return '¡Adiós! Gracias por visitar mi aplicación.'
+# Segunda ruta "/estado"
+@app.route('/estado')
+def estado():
+    return 'Rama1 funcionando correctamente ✔️'
 
 # Verifica si este archivo es el programa principal que se está ejecutando
 if __name__ == '__main__':
